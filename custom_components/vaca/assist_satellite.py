@@ -109,7 +109,10 @@ class ViewAssistSatelliteEntity(WyomingAssistSatellite, VASatelliteEntity):
         self.device.info = service.info
 
         # Init custom settings
-        self.device.custom_settings = {}
+        self.device.custom_settings = {
+            "home_url": config_entry.options.get("home_url", config_entry.data.get("home_url", "")),
+            "auto_redirect_time": config_entry.options.get("auto_redirect_time", config_entry.data.get("auto_redirect_time", 0)),
+        }
 
         # stream tts var to allow interupt and cancel remaining response
         self.stream_tts = False

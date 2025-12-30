@@ -15,12 +15,24 @@
             "user": {
                 "data": {
                     "host": "Хост",
-                    "port": "Порт"
+                    "port": "Порт",
+                    "home_url": "URL главной страницы",
+                    "auto_redirect_time": "Время автоматического перехода (секунды)"
                 }
             },
             "zeroconf_confirm": {
                 "description": "Вы хотите настроить Home Assistant для подключения к службе Wyoming {name}?",
                 "title": "Обнаружена служба Wyoming"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "home_url": "URL главной страницы",
+                    "auto_redirect_time": "Время автоматического перехода (секунды)"
+                }
             }
         }
     },

@@ -4,7 +4,9 @@
       "user": {
         "data": {
           "host": "[%key:common::config_flow::data::host%]",
-          "port": "[%key:common::config_flow::data::port%]"
+          "port": "[%key:common::config_flow::data::port%]",
+          "home_url": "Home page URL",
+          "auto_redirect_time": "Auto redirect time (seconds)"
         }
       },
       "hassio_confirm": {
@@ -22,6 +24,16 @@
       "already_configured": "[%key:common::config_flow::abort::already_configured_service%]",
       "no_services": "No services found at endpoint",
       "no_port": "No port for endpoint"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "home_url": "Home page URL",
+          "auto_redirect_time": "Auto redirect time (seconds)"
+        }
+      }
     }
   },
   "entity": {
